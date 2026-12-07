@@ -1,10 +1,3 @@
-"""
-Adaptive membership inference attack: combine the scores of all individual
-attacks with a logistic-regression classifier (10-fold stratified CV) and
-report the resulting ROC AUC.
-
-Each input JSON maps attack names to {"member_scores": [...], "nonmember_scores": [...]}.
-"""
 import json
 import numpy as np
 from sklearn.linear_model import LogisticRegression
