@@ -121,7 +121,6 @@ Reported experiments are averaged over three random seeds unless otherwise speci
 
 This artifact provides the implementation of MergeMIA and PSD-Merge, together with code for source-model fine-tuning, model merging, dataset-similarity analysis, membership inference attacks, perplexity evaluation, spectral analysis, and ablation experiments.
 
-The artifact also includes dataset preparation procedures, experimental configurations, and selected model checkpoints.
-The remaining checkpoints can be regenerated using the provided code and configurations.
+The artifact also includes dataset preparation procedures, experimental configurations, and selected model checkpoints. The remaining checkpoints can be regenerated using the provided code and configurations.
 
-The artifact is permanently archived on Zenodo.
+The artifact is permanently archived on Zenodo at: https://doi.org/10.5281/zenodo.24977481.
