@@ -60,20 +60,16 @@ Our experiments use the following publicly available datasets.
 Medical Meadow Wikidoc and Finance Alpaca are used in the main experiments, while additional medical datasets are used in the dataset-similarity experiments.
 
 - **Medical Meadow Wikidoc**  
-  `medalpaca/medical_meadow_wikidoc`  
-  https://huggingface.co/datasets/medalpaca/medical_meadow_wikidoc
+  [medalpaca/medical_meadow_wikidoc](https://huggingface.co/datasets/medalpaca/medical_meadow_wikidoc)
 
 - **Finance Alpaca**  
-  `gbharti/finance-alpaca`  
-  https://huggingface.co/datasets/gbharti/finance-alpaca
+  [gbharti/finance-alpaca](https://huggingface.co/datasets/gbharti/finance-alpaca)
 
 - **AlpaCare-MedInstruct-52k**  
-  `lavita/AlpaCare-MedInstruct-52k`  
-  https://huggingface.co/datasets/lavita/AlpaCare-MedInstruct-52k
+  [lavita/AlpaCare-MedInstruct-52k](https://huggingface.co/datasets/lavita/AlpaCare-MedInstruct-52k)
 
 - **Meadow Wikidoc Patient Information**  
-  `medalpaca/medical_meadow_wikidoc_patient_information`  
-  https://huggingface.co/datasets/medalpaca/medical_meadow_wikidoc_patient_information
+  [medalpaca/medical_meadow_wikidoc_patient_information](https://huggingface.co/datasets/medalpaca/medical_meadow_wikidoc_patient_information)
 
 The preprocessing code under `data/` constructs the member/non-member splits and dataset variants used in the experiments.
 The prepared member and non-member evaluation datasets are provided under `data/mia_eval_data/`.
